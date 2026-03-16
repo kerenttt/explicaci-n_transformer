@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Presentacion sobre Aida Quilcue
 
-## Getting Started
+Proyecto en Next.js para una presentacion editorial de una sola pagina, construida con Apache ECharts y una estetica documental inspirada en el lenguaje visual del CNMH: tonos neutros, texturas sobrias y focos de color para la informacion de mayor peso politico.
 
-First, run the development server:
+## Enfoque
+
+La pagina analiza tres ejes:
+
+- la trayectoria de Quilcue desde el movimiento indigena hacia el Congreso;
+- su relacion organica con los movimientos sociales;
+- la coyuntura de 2025-2026, distinguiendo entre su eleccion como vicepresidenta del Senado y su anuncio como formula vicepresidencial nacional.
+
+## Stack
+
+- Next.js 16 con App Router y TypeScript
+- Tailwind CSS v4 para utilidades base
+- Apache ECharts mediante `echarts` y `echarts-for-react`
+
+## Ejecutar
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abrir `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## Notas de contenido
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- La visualizacion usa indices interpretativos para comparar centralidad, visibilidad y capacidad de coalicion. No reemplazan datos electorales oficiales.
+- La lectura de coyuntura evita confundir la vicepresidencia del Senado con la Vicepresidencia de la Republica: la presentacion trabaja precisamente la relacion entre ambas escalas en 2026.
